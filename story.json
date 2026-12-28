@@ -1,19 +1,13 @@
 {
   "style": "2D cartoon animation",
   "characters": {
-    "Mia": "a small girl with a yellow raincoat",
-    "Bolt": "a round blue robot"
+    "Fox": "a small orange fox"
   },
   "scenes": [
     {
-      "picture": "scene_1.png",
-      "who": ["Mia"],
-      "action": "Mia waves her hand and smiles."
-    },
-    {
-      "picture": "scene_2.png",
-      "who": ["Mia", "Bolt"],
-      "action": "Mia on the left laughs. Bolt on the right stands still and blinks."
+      "picture": "fox_1.jpeg",
+      "who": ["Fox"],
+      "action": "Fox waves its raised paw and smiles."
     }
   ]
 }
