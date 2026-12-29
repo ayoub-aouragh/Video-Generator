@@ -1,4 +1,4 @@
 .ipynb_checkpoints/
 __pycache__/
 *.safetensors
-Generated_Videos/
+Generated _Videos/
