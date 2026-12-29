@@ -8,6 +8,11 @@
       "picture": "fox_1.jpeg",
       "who": ["Fox"],
       "action": "Fox waves its raised paw and smiles."
+    },
+    {
+      "picture": "fox_4.jpeg",
+      "who": ["Fox"],
+      "action": "Fox stands on the forest path and blinks. One small blue butterfly flies in from the top and stays visible until the end. Fox looks up at it, happy and surprised."
     }
   ]
 }
